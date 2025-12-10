@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My GitHub Webpage</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f2f6fc;
+            color: #333;
+        }
+
+        /* Navbar */
+        nav {
+            background: #0d47a1;
+            padding: 15px 25px;
+            color: white;
+            font-size: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav a {
+            color: white;
+            margin-left: 15px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 80px 20px;
+            text-align: center;
+            background: linear-gradient(to right, #0d47a1, #1976d2);
+            color: white;
+        }
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+        .hero p {
+            font-size: 20px;
+            opacity: 0.9;
+        }
+        .hero button {
+            margin-top: 20px;
+            padding: 12px 22px;
+            font-size: 18px;
+            border: none;
+            background: white;
+            color: #0d47a1;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .hero button:hover {
+            background: #e3f2fd;
+        }
+
+        /* Cards Section */
+        .section {
+            padding: 50px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        .cards {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .card {
+            background: white;
+            width: 300px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .card h3 {
+            margin-top: 0;
+            color: #0d47a1;
+        }
+        .card p {
+            font-size: 15px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #0d47a1;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div>MyWebsite</div>
+        <div>
+            <a href="#">Home</a>
+            <a href="#">Projects</a>
+            <a href="#">About</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Welcome to My GitHub Page</h1>
+        <p>This webpage was created using HTML and pushed to GitHub.</p>
+        <button onclick="showMessage()">Click Me</button>
+        <p id="msg" style="margin-top:15px; font-size:18px;"></p>
+    </section>
+
+    <!-- Cards Section -->
+    <section class="section">
+        <h2 style="text-align:center; margin-bottom:30px;">My Features</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Fast Setup</h3>
+                <p>This template is easy to copy, edit, and push to GitHub within minutes.</p>
+            </div>
+
+            <div class="card">
+                <h3>Responsive Design</h3>
+                <p>Works well on mobile, tablet, and desktop screens.</p>
+            </div>
+
+            <div class="card">
+                <h3>Clean Layout</h3>
+                <p>Simple and modern UI for beginners and advanced users.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        © <span id="year"></span> My GitHub Webpage
+    </footer>
+
+    <script>
+        // Show button message
+        function showMessage() {
+            document.getElementById("msg").innerHTML = "You clicked the button! This proves JavaScript works too.";
+        }
+
+        // Set the year automatically
+        document.getElementById("year").innerText = new Date().getFullYear();
+    </script>
+
+</body>
+</html>
